@@ -1,57 +1,63 @@
 {
-	"model": {
-		"type": "minecraft:range_dispatch",
-		"property": "minecraft:custom_model_data",
-		"index": 0,
-		"fallback": {
-			"type": "minecraft:condition",
-			"property": "minecraft:using_item",
-			"on_false": {
-				"type": "minecraft:special",
-				"base": "minecraft:item/shield",
-				"model": {
-					"type": "minecraft:shield"
-				}
-			},
-			"on_true": {
-				"type": "minecraft:special",
-				"base": "minecraft:item/shield_blocking",
-				"model": {
-					"type": "minecraft:shield"
-				}
-			}
-		},
-		"entries": [
-			{
-				"threshold": 694258,
-				"model": {
-					"type": "minecraft:condition",
-					"property": "minecraft:using_item",
-					"on_false": {
-						"type": "minecraft:model",
-						"model": "minecraft:_custom/lihco/coldest/extra_shield_solo"
-					},
-					"on_true": {
-						"type": "minecraft:model",
-						"model": "minecraft:_custom/lihco/coldest/extra_shield_solo_blocking"
-					}
-				}
-			},
-			{
-				"threshold": 694259,
-				"model": {
-					"type": "minecraft:condition",
-					"property": "minecraft:using_item",
-					"on_false": {
-						"type": "minecraft:model",
-						"model": "minecraft:_custom/lihco/daga"
-					},
-					"on_true": {
-						"type": "minecraft:model",
-						"model": "minecraft:_custom/lihco/daga_blocking"
-					}
-				}
-			}
-		]
-	}
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:condition",
+      "property": "minecraft:using_item",
+      "transformation": {
+      "left_rotation": [0.0, 0.0, 0.0, 1.0],
+      "right_rotation": [0.0, 0.0, 0.0, 1.0],
+      "scale": [1.0, -1.0, -1.0],
+      "translation": [0.0, 0.0, 0.0]
+      },
+      "on_false": {
+        "type": "minecraft:special",
+        "base": "minecraft:item/shield",
+        "model": {
+          "type": "minecraft:shield"
+        }
+      },
+      "on_true": {
+        "type": "minecraft:special",
+        "base": "minecraft:item/shield_blocking",
+        "model": {
+          "type": "minecraft:shield"
+        }
+      }
+    },
+    "entries": [
+      {
+        "threshold": 694258,
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:using_item",
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "minecraft:_custom/lihco/coldest/extra_shield_solo"
+          },
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "minecraft:_custom/lihco/coldest/extra_shield_solo_blocking"
+          }
+        }
+      },
+      {
+        "threshold": 694259,
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:using_item",
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "minecraft:_custom/lihco/daga"
+          },
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "minecraft:_custom/lihco/daga_blocking"
+          }
+        }
+      }
+    ]
+  }
 }
